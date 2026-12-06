@@ -1,0 +1,16 @@
+name: Bug report
+description: Report unexpected app behaviour using synthetic data
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Include expected behaviour and steps with made-up names. Do not include private paths, indexes or session URLs.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: App version, OS and architecture
+    validations:
+      required: true

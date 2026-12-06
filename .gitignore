@@ -1,0 +1,16 @@
+.folderfinder/
+folders.json
+.env
+.env.*
+*.log
+*.test
+*.exe
+*.zip
+*.app/
+.DS_Store
+Thumbs.db
+__pycache__/
+coverage.out
+/dist/
+/build/
+/FolderFinder
